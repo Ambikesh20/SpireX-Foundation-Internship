@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts for clean typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="default-bg">
+  <div class="dashboard-container">
+    <header class="dashboard-header">
+      <h1>Weather Dashboard</h1>
+      <p>Check real-time weather &amp; 3-day forecast</p>
+    </header>
+
+    <!-- Search Section -->
+    <div class="search-section">
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="city-input" 
+          placeholder="Enter city name (e.g., Patna, London, Tokyo)..." 
+          aria-label="City name"
+        />
+        <button id="search-btn" type="button">Search</button>
+      </div>
+      <button id="location-btn" type="button" title="Use Current Location">
+        📍 Current Location
+      </button>
+    </div>
+
+    <!-- Error / Loading Messages -->
+    <div id="message-box" class="message-box hidden"></div>
+
+    <!-- Main Weather Display -->
+    <main id="weather-content" class="weather-content hidden">
+      <!-- Current Weather Card -->
+      <section class="current-weather-card">
+        <div class="weather-main-info">
+          <div class="city-details">
+            <h2 id="city-name">--</h2>
+            <p id="current-date">--</p>
+            <p id="weather-condition" class="condition-badge">--</p>
+          </div>
+          <div class="temp-display">
+            <span id="weather-icon" class="weather-icon">☀️</span>
+            <span id="temperature">--°C</span>
+          </div>
+        </div>
+
+        <div class="weather-metrics">
+          <div class="metric-card">
+            <span class="metric-icon">💧</span>
+            <div>
+              <p class="metric-label">Humidity</p>
+              <p id="humidity" class="metric-value">--%</p>
+            </div>
+          </div>
+          <div class="metric-card">
+            <span class="metric-icon">💨</span>
+            <div>
+              <p class="metric-label">Wind Speed</p>
+              <p id="wind-speed" class="metric-value">-- km/h</p>
+            </div>
+          </div>
+          <div class="metric-card">
+            <span class="metric-icon">🌡️</span>
+            <div>
+              <p class="metric-label">Feels Like</p>
+              <p id="feels-like" class="metric-value">--°C</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bonus: 3-Day Forecast Section -->
+      <section class="forecast-section">
+        <h3>3-Day Forecast</h3>
+        <div id="forecast-container" class="forecast-grid">
+          <!-- Forecast cards populated dynamically via JavaScript -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
