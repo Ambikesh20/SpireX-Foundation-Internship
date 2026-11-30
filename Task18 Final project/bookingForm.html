@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Your Stay | Luxury Hotel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header Navigation (Matches Team Theme) -->
+  <header class="site-header">
+    <a href="index.html" class="brand-logo">AURELIA<span>PALACE</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="profile.html" id="navAuthLink">Profile</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+  </header>
+
+  <!-- Compact Hero Banner -->
+  <section class="booking-hero">
+    <h1>Reserve Your Luxury Stay</h1>
+    <p>Complete your reservation details below for instant confirmation</p>
+  </section>
+
+  <!-- Main Booking Section -->
+  <main class="booking-section">
+    <h2 class="section-heading">Complete Your Booking</h2>
+
+    <div class="booking-layout">
+      <!-- Left Column: Booking Form Card -->
+      <div class="booking-card form-card">
+        <form id="hotelBookingForm" novalidate>
+          
+          <!-- Selected Hotel Info (Populated from Vaishnavi's Hotel Detail Page) -->
+          <div class="form-group-block">
+            <h3 class="block-title">1. Selected Property</h3>
+            <div class="selected-hotel-banner" id="selectedHotelBanner">
+              <div>
+                <h3 id="displayHotelName">The Grand Aurelia Palace</h3>
+                <p id="displayHotelLocation">Udaipur, Rajasthan • Luxury Heritage Suite</p>
+              </div>
+              <span class="badge-verified">Selected</span>
+            </div>
+          </div>
+
+          <!-- Stay Details -->
+          <div class="form-group-block">
+            <h3 class="block-title">2. Stay & Room Details</h3>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="checkIn">Check-in Date *</label>
+                <input type="date" id="checkIn" name="checkIn" required />
+                <small class="error-msg" id="checkInError"></small>
+              </div>
+
+              <div class="input-group">
+                <label for="checkOut">Check-out Date *</label>
+                <input type="date" id="checkOut" name="checkOut" required />
+                <small class="error-msg" id="checkOutError"></small>
+              </div>
+
+              <div class="input-group">
+                <label for="roomType">Room Category *</label>
+                <select id="roomType" name="roomType">
+                  <option value="standard" data-price="4500">Standard Deluxe Room (₹4,500 / night)</option>
+                  <option value="executive" data-price="7500" selected>Executive Garden Suite (₹7,500 / night)</option>
+                  <option value="royal" data-price="12500">Royal Heritage Villa (₹12,500 / night)</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="roomCount">Number of Rooms *</label>
+                <select id="roomCount" name="roomCount">
+                  <option value="1" selected>1 Room</option>
+                  <option value="2">2 Rooms</option>
+                  <option value="3">3 Rooms</option>
+                  <option value="4">4 Rooms</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="adults">Adults *</label>
+                <select id="adults" name="adults">
+                  <option value="1">1 Adult</option>
+                  <option value="2" selected>2 Adults</option>
+                  <option value="3">3 Adults</option>
+                  <option value="4">4 Adults</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="children">Children</label>
+                <select id="children" name="children">
+                  <option value="0" selected>0 Children</option>
+                  <option value="1">1 Child</option>
+                  <option value="2">2 Children</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Guest Information (Auto-fills if logged in via Ankita's Login Page) -->
+          <div class="form-group-block">
+            <h3 class="block-title">3. Primary Guest Details</h3>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="guestName">Full Name *</label>
+                <input type="text" id="guestName" name="guestName" placeholder="Enter your full name" required />
+                <small class="error-msg" id="nameError"></small>
+              </div>
+
+              <div class="input-group">
+                <label for="guestEmail">Email Address *</label>
+                <input type="email" id="guestEmail" name="guestEmail" placeholder="name@example.com" required />
+                <small class="error-msg" id="emailError"></small>
+              </div>
+
+              <div class="input-group">
+                <label for="guestPhone">Phone Number *</label>
+                <input type="tel" id="guestPhone" name="guestPhone" placeholder="10-digit mobile number" maxlength="10" required />
+                <small class="error-msg" id="phoneError"></small>
+              </div>
+
+              <div class="input-group">
+                <label for="idProof">ID Proof Type</label>
+                <select id="idProof" name="idProof">
+                  <option value="Aadhaar Card">Aadhaar Card</option>
+                  <option value="Passport">Passport</option>
+                  <option value="Driving License">Driving License</option>
+                  <option value="Voter ID">Voter ID</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="input-group full-width">
+              <label for="specialRequests">Special Requests (Optional)</label>
+              <textarea id="specialRequests" name="specialRequests" rows="3" placeholder="E.g., Early check-in, airport pickup, dietary preferences..."></textarea>
+            </div>
+          </div>
+
+          <!-- Payment Mode -->
+          <div class="form-group-block">
+            <h3 class="block-title">4. Payment Preference</h3>
+            <div class="payment-options">
+              <label class="payment-radio">
+                <input type="radio" name="paymentMethod" value="Pay at Hotel" checked />
+                <span>Pay at Hotel</span>
+              </label>
+              <label class="payment-radio">
+                <input type="radio" name="paymentMethod" value="UPI / QR" />
+                <span>UPI / QR</span>
+              </label>
+              <label class="payment-radio">
+                <input type="radio" name="paymentMethod" value="Credit / Debit Card" />
+                <span>Credit / Debit Card</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary submit-btn">Confirm Booking</button>
+        </form>
+      </div>
+
+      <!-- Right Column: Live Fare Summary (Connects with Asmit's Price Calculator Logic) -->
+      <aside class="booking-card summary-card">
+        <img 
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" 
+          alt="Luxury Hotel Room" 
+          class="summary-hotel-img"
+          id="summaryHotelImg"
+        />
+
+        <div class="summary-content">
+          <h3>Booking Summary</h3>
+          <p class="summary-subtitle" id="summaryRoomLabel">Executive Garden Suite</p>
+
+          <div class="summary-dates">
+            <div>
+              <span>CHECK-IN</span>
+              <strong id="summaryCheckIn">--</strong>
+            </div>
+            <div>
+              <span>CHECK-OUT</span>
+              <strong id="summaryCheckOut">--</strong>
+            </div>
+          </div>
+
+          <hr class="divider" />
+
+          <!-- Price Breakdown -->
+          <div class="price-breakdown">
+            <div class="price-row">
+              <span>Room Rate (<span id="ratePerNight">₹7,500</span> &times; <span id="totalNights">1</span> Night)</span>
+              <span id="baseRoomTotal">₹7,500</span>
+            </div>
+            <div class="price-row">
+              <span>Rooms Selected</span>
+              <span id="summaryRoomsCount">1 Room</span>
+            </div>
+            <div class="price-row">
+              <span>Guests</span>
+              <span id="summaryGuestsCount">2 Adults, 0 Children</span>
+            </div>
+            <div class="price-row">
+              <span>GST & Luxury Tax (12%)</span>
+              <span id="taxAmount">₹900</span>
+            </div>
+          </div>
+
+          <hr class="divider" />
+
+          <div class="total-price-row">
+            <span>Total Payable</span>
+            <span class="price-highlight" id="grandTotal">₹8,400</span>
+          </div>
+
+          <p class="policy-note">Free cancellation up to 24 hours before check-in. No hidden charges.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Confirmation Modal (Saves to Rakshita's Booking History) -->
+  <div class="modal-overlay" id="confirmationModal">
+    <div class="modal-box">
+      <div class="modal-icon">&#10003;</div>
+      <h3>Booking Confirmed!</h3>
+      <p>Thank you, <strong id="modalGuestName">Guest</strong>. Your luxury stay has been reserved.</p>
+      
+      <div class="booking-receipt">
+        <p><strong>Booking ID:</strong> <span id="modalBookingId">BK-202600</span></p>
+        <p><strong>Hotel:</strong> <span id="modalHotelName">The Grand Aurelia Palace</span></p>
+        <p><strong>Dates:</strong> <span id="modalStayDates">--</span></p>
+        <p><strong>Total Amount:</strong> <span class="price-highlight" id="modalTotalAmount">₹8,400</span></p>
+      </div>
+
+      <div class="modal-actions">
+        <a href="profile.html" class="btn-primary">View Booking History</a>
+        <button type="button" class="btn-secondary" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer (Matches Team Theme) -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Aurelia Palace Luxury Hotels. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
