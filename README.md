@@ -1,186 +1,147 @@
-# SpireX Foundation – Front-End Development Internship
+# SpireX Foundation Front-End Development Internship
 
-Welcome to my internship task repository at **SpireX Foundation**.
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Internship](https://img.shields.io/badge/Duration-November%202026-blue)
+![Technology](https://img.shields.io/badge/HTML-CSS-JavaScript-orange)
 
-This repository contains my practical assignments, projects, and learning progress during my one-month Front-End Development Internship.
+A complete collection of the front-end development tasks completed during my internship at **SpireX Foundation**. This repository documents the progression from basic HTML pages to responsive layouts and interactive JavaScript applications.
 
-## 👨‍💻 Internship Details
+## Internship Details
 
 | Detail | Information |
-|---|---|
+| --- | --- |
 | Organization | SpireX Foundation |
-| Intern Name | Ambikesh Kumar |
-| Position | Front-End Development Intern |
-| Intern ID | SXF-I26NV-001 |
-| Internship Mode | Remote |
+| Intern | Ambikesh Kumar |
+| Role | Front-End Development Intern |
+| Internship ID | SXF-I26NV-001 |
+| Mode | Remote |
 | Duration | 1 November 2026 – 30 November 2026 |
 
----
+## Final Project
 
-# 📚 Internship Tasks
+The **Royal Hotel** application in `Final Project/` is the main capstone project of the internship. It is a responsive, multi-section hotel website with room discovery, filtering, sorting, account authentication, booking, a price calculator, and booking history.
 
-## ✅ Task 1 – Beginner Session
+Key features include:
 
-**Date:** 02 November 2026
+- Responsive hotel landing page and navigation
+- Room search by name, category, view, amenity, and budget
+- Room sorting and detailed room information
+- Hotel facilities, gallery, and contact sections
+- Registration, login, logout, and password recovery
+- Stay and room selection with GST-inclusive pricing
+- Local booking history and account profile management
+- Browser persistence using `localStorage` and `sessionStorage`
 
-**Status:** Completed
+## Internship Tasks
 
-### Learning Objectives
-- Installing and setting up Visual Studio Code.
-- Creating and opening a project folder.
-- Understanding HTML, CSS, and JavaScript fundamentals.
+| Task | Project | Technologies | Description |
+| --- | --- | --- | --- |
+| 1 | First Webpage | HTML | Introduction webpage for Ambikesh Kumar |
+| 2 | About Me | HTML | Personal information, skills, hobbies, image, and link |
+| 3 | Registration Form | HTML, CSS | Basic registration form layout and styling |
+| 4 | Interactive Profile | HTML, CSS, JavaScript | Profile page with skills and button interaction |
+| 5 | Student Registration Form | HTML, CSS, JavaScript | Student account form with validation and feedback |
+| 6 | Responsive Profile Cards | HTML, CSS | Team profile card layout |
+| 7 | Interactive To-Do List | HTML, CSS, JavaScript | Add, remove, and manage daily tasks |
+| 8 | Quiz App | HTML, CSS, JavaScript | Multiple-choice quiz with scoring |
+| 9 | Background Color Changer | HTML, CSS, JavaScript | Random or generated background color updates |
+| 10 | Simple Counter App | HTML, CSS, JavaScript | Increment, decrement, and reset controls |
+| 11 | Simple Image Gallery | HTML, CSS, JavaScript | Gallery layout and dynamic image interactions |
+| 12 | Number Guessing Game | HTML, CSS, JavaScript | Guess a number and receive feedback |
+| 13 | Password Strength Checker | HTML, CSS, JavaScript | Real-time password strength evaluation |
+| 14 | Rock, Paper, Scissors | HTML, CSS, JavaScript | Interactive game against the computer |
+| 15 | NovaCart Online Store | HTML, CSS, JavaScript | Product search, cart drawer, totals, and checkout UI |
+| 16 | Simple Calculator | HTML, CSS, JavaScript | Basic arithmetic operations |
+| 17 | Weather Dashboard | HTML, CSS, JavaScript | Weather dashboard interface and dynamic content |
+| 18 | Luxury Hotel Booking Form | HTML, CSS, JavaScript | Team-style hotel reservation and live fare summary |
 
-### Practical Assignment
-
-Created my first webpage using HTML.
-
-**Requirements:**
-- My name.
-- A short introduction about myself.
-- One heading.
-- One paragraph.
-
-**Learning Outcome:** Learned the basic structure of an HTML webpage and practiced creating a simple webpage.
-
----
-
-## ✅ Task 2 – About Me Webpage
-
-**Status:** Completed
-
-### Task Description
-
-Created a simple personal "About Me" webpage using HTML tags.
-
-### Requirements
-- Display my name.
-- Add a short introduction.
-- List my skills.
-- Display my hobbies.
-- Add one image.
-- Include one website link.
-
-**Learning Outcome:** Practiced HTML headings, paragraphs, lists, images, and hyperlinks.
-
----
-
-## ✅ Task 3 – Registration Form
-
-**Status:** Completed
-
-### Task Description
-
-Created a simple Registration Form using HTML and CSS.
-
-### Form Fields
-- Name
-- Email
-- Phone Number
-- Password
-- Gender
-- Submit Button
-
-### Technologies Used
-- HTML
-- CSS
-
-**Learning Outcome:** Practiced HTML forms, input fields, form elements, and CSS styling.
-
----
-
-## ✅ Task 4 – Interactive Profile Page
-
-**Status:** Completed
-
-### Task Description
-
-Created a simple Interactive Profile Page using HTML, CSS, and JavaScript.
-
-### Requirements
-- Display my name.
-- Add a short introduction.
-- Display my skills.
-- Add a "Click Me" button.
-- Use CSS to style the webpage.
-- Use JavaScript to display a message when the button is clicked.
-
-### Technologies Used
-- HTML
-- CSS
-- JavaScript
-
-**Learning Outcome:** Practiced webpage styling, JavaScript event handling, button click interactions, and DOM manipulation.
-
----
-
-# 📁 Project Structure
-
-```text
-Spirex-Front-Development/
-│
-├── Task1/
-│   └── index.html
-│
-├── Task2/
-│   └── index.html
-│
-├── Task3/
-│   ├── index.html
-│   └── style.css
-│
-├── Task4/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── .gitignore
-└── README.md
-```
-
-*Note: Update the folder structure if your actual filenames or folders are different.*
-
----
-
-# 🛠️ Technologies & Tools
+## Technologies and Tools
 
 - HTML5
 - CSS3
 - JavaScript
+- DOM manipulation
+- Responsive web design
+- Browser `localStorage` and `sessionStorage`
 - Visual Studio Code
-- Git
-- GitHub
+- Git and GitHub
 
----
+## Repository Structure
 
-# 📊 Internship Progress
+```text
+SpireX-Foundation-Internship/
+├── Task 1/
+├── Task 2/
+├── Task3/
+├── Task4/
+├── Task5/
+├── Task6/
+├── Task7/
+├── Task8/
+├── Task9/
+├── Task10/
+├── Task11/
+├── Task12/
+├── Task13/
+├── Task14/
+├── Task15/
+├── Task16/
+├── Task 17/
+├── Task18 Final project/
+├── Final Project/
+├── Offer Latter/
+├── Tasks/
+├── .gitignore
+└── README.md
+```
 
-| Task | Assignment | Status |
-|---|---|---|
-| Task 1 | Beginner Session – First Webpage | ✅ Completed |
-| Task 2 | About Me Webpage | ✅ Completed |
-| Task 3 | Registration Form | ✅ Completed |
-| Task 4 | Interactive Profile Page | ✅ Completed |
+Most task folders contain an `index.html`, `style.css`, and `script.js`. Some early folders use task-specific names, such as `task3.html`, `task3.css`, `task4.html`, and `task4.js`.
 
-**Total Tasks Completed: 4**
+## Running the Projects
 
----
+No package manager or build process is required.
 
-# 🎯 Repository Purpose
+1. Clone the repository:
 
-This repository documents my learning journey, practical assignments, and technical progress throughout the SpireX Foundation Front-End Development Internship.
+   ```bash
+   git clone https://github.com/Ambikesh20/SpireX-Foundation-Internship.git
+   ```
 
-I will continue updating this repository as I complete additional internship tasks and projects.
+2. Open the repository folder in Visual Studio Code.
 
----
+3. Open any task's HTML file in a browser.
 
-## 👤 Author
+4. For the recommended development experience, install the **Live Server** extension in VS Code, right-click the HTML file, and select **Open with Live Server**.
+
+Example:
+
+```text
+Final Project/index.html
+```
+
+Open this file to run the Royal Hotel capstone project.
+
+## Skills Gained
+
+- Writing semantic HTML
+- Styling layouts with CSS
+- Building responsive interfaces
+- Handling DOM events
+- Creating reusable JavaScript functions
+- Implementing form validation
+- Managing browser-side application state
+- Debugging and inspecting front-end applications
+- Organizing multi-file web projects
+- Using Git and GitHub for version control
+
+## Learning Outcome
+
+This internship provided hands-on experience in converting requirements into complete front-end interfaces. The work progressed from foundational HTML and CSS into data-driven JavaScript applications, responsive design, browser storage, form handling, filtering, cart behavior, games, dashboards, and a fully interactive hotel booking project.
+
+## Author
 
 **Ambikesh Kumar**
 
 - GitHub: [@Ambikesh20](https://github.com/Ambikesh20)
 - Role: Front-End Development Intern
 - Organization: SpireX Foundation
-
----
-
-*Learning • Building • Growing with SpireX Foundation* 🚀
